@@ -169,3 +169,15 @@ docker compose exec -T db pg_dump -U starkids -d starkids -Fc > "starkids-$(date
 ## 许可证
 
 [GNU Affero General Public License v3.0](LICENSE) · [Panda-995 / StarKids](https://github.com/Panda-995/StarKids)
+
+---
+
+## Support | 支持
+
+如果这个项目对你有帮助，欢迎赞赏支持！
+
+<p align="center">
+  <img src=".github/赞赏码.png" width="200" alt="赞赏码">
+  <br>
+  <sub>赞赏码</sub>
+</p>
